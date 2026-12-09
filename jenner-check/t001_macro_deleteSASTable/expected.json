@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-09T09:24:25.714972Z",
+  "_captured_run_id": "r_dd191ca6169749c9925d4690042fbc64",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Deleting WORK.CLASS_COPY (memtype=DATA).",
+    "NOTE: exists after delete = 0",
+    "NOTE: The data set WORK.CLASS_COPY has 19 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

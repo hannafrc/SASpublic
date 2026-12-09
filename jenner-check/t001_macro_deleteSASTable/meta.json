@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_deleteSASTable",
+  "source_file": "makra.sas",
+  "source_blob_sha": "88f4c816f024142b6354693e960832cb704c519d",
+  "source_commit": "2026b41586f8bd270670be2f2af668a051d186c0",
+  "notes": "deleteSASTable macro copied verbatim; a small caller builds WORK.CLASS_COPY from SASHELP.CLASS, deletes it through the macro and checks it is gone."
+}
